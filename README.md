@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ruth-mutua.github.io"><img src="./assets/banner.svg" alt="ruth-mutua: platform & cloud engineer. Kubernetes and the art of not getting paged." width="100%" /></a>
+  <a href="https://ruth-mutua.github.io"><img src="./assets/banner.svg" alt="ruth-mutua: cloud architect & platform engineer. Cloud architecture and the art of not getting paged." width="100%" /></a>
 </p>
 
 <p align="center">
@@ -15,9 +15,11 @@ metadata:
   name: ruth-mutua
   location: Nairobi, Kenya  # EAT, UTC+3
 spec:
-  role: platform & cloud engineer
+  role: cloud architect & platform engineer
   clouds: [aws, azure, gcp]
+  certs: [gcp-professional-cloud-architect, aws-solutions-architect-associate, gcp-associate-cloud-engineer, aws-cloud-practitioner]
   focus:
+    - cloud architecture
     - backend services & apis
     - ci/cd & devops
     - kubernetes in production
